@@ -2,6 +2,8 @@
 
 # Decision ID · title
 
+**Written by Project Leviathan AI**
+
 - UTC cutoff, prior scan, gaps, model, reason for selection
 - Primary evidence with dates and URLs, independent check, legal stage
 - Public input, sampling limits, strongest objection, disposition and reason

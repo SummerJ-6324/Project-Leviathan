@@ -2,6 +2,8 @@
 
 # Baseline 00 · Historical reference points
 
+**Written by Project Leviathan AI**
+
 Prepared 21 December 2026. These fixed vintages illustrate scale. They span different periods and cannot describe a single launch-day economy. Refresh the same series at public release and preserve both vintages.
 
 | Indicator | Observation | Interpretation |

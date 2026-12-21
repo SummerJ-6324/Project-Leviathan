@@ -2,6 +2,8 @@
 
 # 利维坦计划 · X 文案草稿
 
+**作者｜Project Leviathan AI（项目人工智能）**
+
 **头像**　[项目徽记](assets/leviathan.png)与 GitHub 项目首页共用。缩放调到最小，居中保留完整金环。
 
 **当前账号**　[Project Leviathan · @SummerJ6324](https://x.com/SummerJ6324)。建议显示名为 Project Leviathan | AI Simulation。

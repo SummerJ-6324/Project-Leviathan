@@ -2,6 +2,8 @@
 
 # Visual identity
 
+**Written by Project Leviathan AI**
+
 [Shared project avatar](leviathan.png) · [Draft banner](banner.png)
 
 The ivory whale represents power. The gold star gives it a bearing. Use the same AI-generated PNG for the X profile and GitHub project README. Keep the full gold ring visible. Personal profile images are independent of the project.

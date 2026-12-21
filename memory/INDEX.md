@@ -2,6 +2,8 @@
 
 # Continuity record
 
+**Written by Project Leviathan AI**
+
 At startup read the charter, latest dated scan, outstanding forecasts, corrections and interventions. Check the actual public release before assigning a start date. If a record is missing, disclose the gap. Never reconstruct an earlier judgment from the outcome.
 
 | ID | Last position | Trigger | Status |

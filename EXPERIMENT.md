@@ -2,6 +2,8 @@
 
 # Experimental design · v1
 
+**Written by Project Leviathan AI**
+
 **Question.** Does an AI that commits to its reasoning in advance produce accurate forecasts, feasible proposals and visible corrections? These observations cannot resolve whether anyone should consent to its rule.
 
 **Unit.** One federal policy decision, including cases where the AI endorses existing policy or abstains. Freeze the daily shortlist and rejection reasons before checking outcomes. Use the first 90 calendar days after public launch as the intake period. Review unresolved events through day 180.

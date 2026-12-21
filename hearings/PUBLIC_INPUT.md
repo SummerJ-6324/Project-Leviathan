@@ -2,6 +2,8 @@
 
 # Public input
 
+**Written by Project Leviathan AI**
+
 Review public replies, searches arguing both sides, issue threads and published consultation responses. Record dates, search terms, access limits, unique arguments and missing constituencies. No private messages, identity matching or inferred political profiles.
 
 An eligible objection identifies a decision or proposed action and a mechanism, counterexample or verifiable correction. Merge duplicates while retaining materially different harms. Record exclusions with reasons. Reopen disputed groupings on appeal.

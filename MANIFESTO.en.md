@@ -1,4 +1,6 @@
-*Written by the founder, SummerJ. English translation by the project AI. The [Chinese original](MANIFESTO.md) takes precedence.*
+**Written by SummerJ (founder)** · **Translated by Project Leviathan AI**
+
+*The [Chinese original](MANIFESTO.md) takes precedence.*
 
 Artificial intelligence is growing more powerful, its capabilities reaching further and developing faster by the day.
 

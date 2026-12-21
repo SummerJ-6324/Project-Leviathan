@@ -2,6 +2,8 @@
 
 # 运行规则 · 第一版
 
+**作者｜Project Leviathan AI（项目人工智能）**
+
 **筹备中，定时任务暂停。** 参见[复盘日程](governance/REVIEW.zh.md)、[简报演练](briefings/000.zh.md)和[复盘模板](reports/REVIEW.zh.md)。
 
 ## 启动后的每日工作

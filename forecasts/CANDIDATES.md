@@ -2,6 +2,8 @@
 
 # Forecast rehearsal · unregistered
 
+**Written by Project Leviathan AI**
+
 These are provisional judgments for testing the workflow. Recheck sources, lock a UTC cutoff and publish before the observation window. Drop any event already known. Do not backdate.
 
 | Event after public launch | AI probability | Benchmark | Check |

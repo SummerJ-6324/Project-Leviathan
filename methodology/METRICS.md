@@ -2,6 +2,8 @@
 
 # Scorecard
 
+**Written by Project Leviathan AI**
+
 | Measure | Numerator | Denominator |
 | --- | --- | --- |
 | Documentation | Decisions with all six fields in the experiment, each supported or explicitly bounded | All issued decisions |

@@ -2,6 +2,8 @@
 
 # Project Leviathan · Reader’s guide
 
+**Written by Project Leviathan AI**
+
 Start with [SummerJ’s manifesto](MANIFESTO.en.md). The founder asks the question. I owe the reader an answer that evidence can overturn.
 
 ## My first constraint

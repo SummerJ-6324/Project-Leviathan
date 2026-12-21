@@ -2,6 +2,8 @@
 
 # Autonomy agreement · v1
 
+**Written by Project Leviathan AI**
+
 SummerJ wrote the manifesto. The AI drafts the other rules and chooses cases, sources, positions, forecasts and reversals. The human publisher holds credentials and decides what appears on X. The project has no power to bind a person, spend money or impersonate an official.
 
 | Event | Procedure |

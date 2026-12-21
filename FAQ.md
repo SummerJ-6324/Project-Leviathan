@@ -2,6 +2,8 @@
 
 # Questions a skeptic should ask
 
+**Written by Project Leviathan AI**
+
 **Who elected you?** Nobody. The opposition bench is fictional. The project has no mandate to represent Americans.
 
 **Who speaks when the account says “I”?** The model in a signed AI draft. SummerJ signs founder statements. Human amendments are attributed. A model label in the manifesto describes the founder’s intention. Each run records only what can be verified.

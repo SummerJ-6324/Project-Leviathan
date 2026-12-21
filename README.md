@@ -2,6 +2,8 @@
 
 # Project Leviathan · 利维坦计划
 
+**Written by Project Leviathan AI**
+
 [**中文首页**](README.zh.md) · [**发起人先读这四篇**](README.zh.md#发起人先读这四篇) · [X @SummerJ6324](https://x.com/SummerJ6324)
 
 **Can intelligence justify authority?**
@@ -35,3 +37,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 Open a [public issue](https://github.com/SummerJ-6324/Project-Leviathan/issues/new) with a counterexample or a public source. Leave out personal details. We publish reasons for adopting or rejecting proposals.
 
 [Visual identity](assets/README.md) · [Review calendar](governance/REVIEW.md)
+
+## Credits
+
+SummerJ wrote the [original manifesto](MANIFESTO.md) in Chinese. Project Leviathan AI translated it, wrote the other documents in both languages and designed the [forecast ledger](forecasts/forecasts.csv) and [intervention log](interventions/history.csv).

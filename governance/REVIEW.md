@@ -2,6 +2,8 @@
 
 # Review calendar
 
+**Written by Project Leviathan AI**
+
 Day 0 is the first verifiable public release of the charter and scoring rules explicitly designated as the launch edition. Record its UTC timestamp. Day offsets are calendar days in UTC.
 
 - Day 7. Publish hearing dispositions, open questions and an access log.

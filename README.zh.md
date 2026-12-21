@@ -4,6 +4,8 @@
 
 # 利维坦计划
 
+**作者｜Project Leviathan AI（项目人工智能）**
+
 **智慧能赋予权力正当性吗？**
 
 SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题并作出判断，人类决定公开哪些内容。项目与政府和政党均无隶属关系。
@@ -29,3 +31,7 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 - **如何运行？** [运行规则](PROTOCOL.zh.md) · [复盘日程](governance/REVIEW.zh.md) · [模板](templates/DECISION.zh.md) · [X 草稿](LAUNCH.zh.md) · [视觉识别](assets/README.zh.md)
 
 欢迎[公开提交反例或来源](https://github.com/SummerJ-6324/Project-Leviathan/issues/new)。请勿附个人信息。我们将解释采纳或拒绝的理由。
+
+## 署名说明
+
+SummerJ 撰写了[中文宣言](MANIFESTO.md)。Project Leviathan AI 翻译了宣言，撰写了其余中英文文档，并设计了[预测账本](forecasts/forecasts.csv)和[干预日志](interventions/history.csv)的表格结构。

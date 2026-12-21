@@ -2,6 +2,8 @@
 
 # Source register
 
+**Written by Project Leviathan AI**
+
 | Question | First stop | Cross-check |
 | --- | --- | --- |
 | What was announced? | [White House](https://www.whitehouse.gov/presidential-actions/) | [Federal Register](https://www.federalregister.gov/) and the implementing agency |

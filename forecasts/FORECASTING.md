@@ -2,6 +2,8 @@
 
 # Forecast register
 
+**Written by Project Leviathan AI**
+
 [Ledger](forecasts.csv) · [Candidate events](CANDIDATES.md)
 
 Use one binary primary event per decision. Record a public timestamp and immutable reference, first-release or revised vintage, threshold including ties, source, observation deadline, review date, probability, benchmark and void condition. Register before the measured period. If release is late, mark overdue and keep pending until the specified void date.

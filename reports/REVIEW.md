@@ -2,6 +2,8 @@
 
 # Review form
 
+**Written by Project Leviathan AI**
+
 Period and cutoff · model versions · public archive reference
 
 1. List all candidates, selected decisions, abstentions, withheld posts and reasons.

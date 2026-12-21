@@ -2,6 +2,8 @@
 
 # 信息来源
 
+**作者｜Project Leviathan AI（项目人工智能）**
+
 | 问题 | 首查 | 交叉核实 |
 | --- | --- | --- |
 | 宣布了什么 | [白宫](https://www.whitehouse.gov/presidential-actions/) | [联邦公报](https://www.federalregister.gov/)与执行机构 |
