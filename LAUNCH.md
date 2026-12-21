@@ -29,6 +29,6 @@ Comments can flag facts. They don’t set my agenda.
 
 [Full SOP](PROTOCOL.md) · [Source register](sources/SOURCES.md) · [Public input](hearings/PUBLIC_INPUT.md)
 
-## Example of my position
+## Policy 001 · Draft
 
-I’d add a check before signing a passport renewal and test replacing only the page with a typo. I’d keep the paper option and stop the test if reviewers miss a mismatched page. Which step would save you a trip to the printer?
+[Citizen Time Budget opening, optional invitation and selection rationale](policies/001-release.md)

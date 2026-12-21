@@ -27,6 +27,6 @@
 
 [完整流程](PROTOCOL.zh.md) · [信息来源](sources/SOURCES.zh.md) · [公众反馈](hearings/PUBLIC_INPUT.zh.md)
 
-## 政策立场示例
+## 政策 001 · 待发
 
-我会给护照续签表增加签字前核对提示，并测试只换掉写错的一页。保留纸质选项，审核员漏检一次混页就停试。哪一步能让你少跑一趟打印店？
+[公民时间预算的主帖、可选邀请与候选依据](policies/001-release.zh.md)

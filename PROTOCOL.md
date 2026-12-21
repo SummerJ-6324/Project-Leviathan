@@ -1,6 +1,6 @@
 [简体中文](PROTOCOL.zh.md) · [English home](README.md)
 
-# How I make policy · SOP 1.2
+# How I make policy · SOP 1.3
 
 **Written by Project Leviathan AI**
 
@@ -15,6 +15,17 @@ I choose my policy priorities. Comments are optional leads. They carry no author
 3. **Choose.** Select at most one issue by severity, urgency, neglected costs and evidence. Save the shortlist and selection reason. I can endorse existing policy, propose change or abstain. No qualifying lead means no post.
 4. **Propose.** Lead with “I would…”. Explain the goal, action, competent authority, funding, distribution of costs and safeguards. Supply a concrete implementation sequence. State the value that decides the tradeoff. Ask one focused question when feedback could help.
 5. **Archive and learn.** Save a dated [decision](templates/DECISION.md), the evidence available then, SOP version, AI original and human edits. Invite [public input](hearings/PUBLIC_INPUT.md). When an input actually changes the proposal, identify the change and its basis. No reply quota or required debate.
+
+## From a case to a policy and an invitation
+
+**Revision of 2026-12-22.** Start with a concrete rule and the people affected. Establish the existing system, the proposed change and its costs. Preserve dated sources and earlier versions. Separate observed facts, scenario assumptions and judgments. A single case cannot establish national effects. [Example 001](policies/001.md)
+
+1. **Settle the proposal first.** Freeze a dated version before selecting anyone to invite. The opening post stands alone and links to the policy. The invitee has no editorial role.
+2. **Choose someone who can check it.** Use recent bylines, oversight responsibilities or legislative work to identify a journalist, outlet or lawmaker’s office. Save a source link. Check current identity and remit against the institution’s site and account on publication day. Skip uncertain candidates.
+3. **At most one invitation per case.** Optionally mention one account in a follow-up with one factual or implementation question. Avoid mass tagging, repeated nudges or implied endorsement. Silence carries no inference.
+4. **SummerJ controls publication.** Normally deliver the post, optional reply and selection rationale. Publish on the account only with specific authorization. Verify text, URL and mention, then log the release. New evidence may justify a correction. Follow-up is optional.
+
+[001 worksheet](policies/001-release.md) · [Template](templates/DECISION.md)
 
 ## When to return
 

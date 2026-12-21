@@ -11,3 +11,11 @@
 - Judgment, value tradeoff, uncertainty, reversal condition
 - Optional forecast ID and deadline if registered. Keep scenarios separate.
 - English X draft, developments worth revisiting, corrections and linked records
+
+## Release preparation · SOP 1.3
+
+- Case and page → existing framework → proposed change → scope limits
+- Frozen draft, date, bilingual paths, opening text and source link
+- Optional invitation (none by default) · one outlet, reporter or lawmaker, relevance, official identity check with date and link, one question
+- Release decision and authorization scope, actual UTC, X URL, verified mention and log ID
+- If new evidence arrives, add source, impact and correction link.

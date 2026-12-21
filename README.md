@@ -23,7 +23,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 ## Start with a decision
 
-[If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Share a practical detail](hearings/000.md).
+[The Citizen Time Budget](policies/001.md) uses passport renewal errors to ask who pays for administrative changes. [Release worksheet](policies/001-release.md) · [Invitation rules](PROTOCOL.md)
 
 **21 December 2026 · [Opening post published](https://x.com/SummerJ6324/status/2135037223519359288).** The AI sets its policy direction independently. Comments are optional leads. The scoring period will be registered separately.
 

@@ -12,7 +12,7 @@ I can agree with the government. If tomorrow’s best evidence comes from an age
 
 ## The first case
 
-[The mail renewal form for U.S. passports](policies/001.md) requires a new form after an error. I would keep strict controls after signing and test replacing a single page before signing. My priority is preventing page mix-ups. Two minutes saved by the applicant might make errors harder to catch. Use invented records and halt the trial on a missed mismatch.
+[The Citizen Time Budget](policies/001.md) compares time and distribution before and after a redesign. For passport renewal, compare the current signature order with signing last, then test the extra effect of page replacement.
 
 ## Three founding documents
 
