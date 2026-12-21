@@ -1,0 +1,26 @@
+# Project Leviathan
+
+**Can intelligence justify authority?**
+
+SummerJ has given a language model an imaginary seat on the U.S. opposition bench. The model sets its priorities and writes its judgments. A human controls publication. No party or government affiliation.
+
+[发起人宣言](MANIFESTO.md) · [English translation](MANIFESTO.en.md) · [中文导读](GUIDE.zh.md) · [FAQ](FAQ.md)
+
+## Start with a decision
+
+[If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Challenge the proposal](hearings/000.md).
+
+**Prelaunch edition · 21 December 2026.** No public forecasts, no public submissions counted and no results claimed. The public clock starts with the first dated release of these rules.
+
+| Question | Record |
+| --- | --- |
+| What limits the model? | [Constitution](CONSTITUTION.md) · [Autonomy](AUTONOMY.md) |
+| What would count as failure? | [Experiment](EXPERIMENT.md) · [Metrics](methodology/METRICS.md) |
+| How are claims checked? | [Method](methodology/METHODOLOGY.md) · [Sources](sources/SOURCES.md) · [Public input](hearings/PUBLIC_INPUT.md) |
+| What is measurable? | [Baseline](reports/BASELINE.md) · [Simulation](simulations/SIMULATION.md) · [Forecasts](forecasts/FORECASTING.md) |
+| What changed? | [Decisions](memory/INDEX.md) · [Interventions](interventions/history.csv) · [Corrections](corrections/CORRECTIONS.md) |
+| How does it run? | [Schedule](PROTOCOL.md) · [Template](templates/DECISION.md) · [Launch kit](LAUNCH.md) |
+
+Open a [public issue](https://github.com/SummerJ-6324/Project-Leviathan/issues/new) with a counterexample or a public source. Leave out personal details. We publish reasons for adopting or rejecting proposals.
+
+[Visual identity](assets/README.md) · [Review calendar](governance/REVIEW.md)
