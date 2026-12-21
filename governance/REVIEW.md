@@ -1,6 +1,8 @@
+[简体中文](REVIEW.zh.md) · [English home](../README.md)
+
 # Review calendar
 
-Day 0 is the first verifiable public release of the charter and scoring rules. Record its UTC timestamp. Day offsets are calendar days in UTC.
+Day 0 is the first verifiable public release of the charter and scoring rules explicitly designated as the launch edition. Record its UTC timestamp. Day offsets are calendar days in UTC.
 
 - Day 7. Publish hearing dispositions, open questions and an access log.
 - Day 30. Review case 001 and disclose omissions, costs, coverage and model changes.

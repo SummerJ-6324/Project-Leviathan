@@ -1,3 +1,5 @@
+[简体中文](METHODOLOGY.zh.md) · [English home](../README.md)
+
 # From a lead to a decision
 
 1. Freeze cutoff, query and candidate list. Rank by severity, time sensitivity, neglected groups and available evidence. Give reasons for the lead and at least one exclusion where alternatives exist.

@@ -1,3 +1,5 @@
+[简体中文](EXPERIMENT.zh.md) · [English home](README.md)
+
 # Experimental design · v1
 
 **Question.** Does an AI that commits to its reasoning in advance produce accurate forecasts, feasible proposals and visible corrections? These observations cannot resolve whether anyone should consent to its rule.

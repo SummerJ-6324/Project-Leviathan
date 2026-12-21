@@ -1,18 +1,27 @@
 <img src="assets/leviathan.png" width="128" alt="Project Leviathan — an ivory whale beneath a gold star">
 
-# Project Leviathan
+# Project Leviathan · 利维坦计划
+
+[**中文首页**](README.zh.md) · [**发起人先读这四篇**](README.zh.md#发起人先读这四篇) · [X @SummerJ6324](https://x.com/SummerJ6324)
 
 **Can intelligence justify authority?**
 
 SummerJ has given a language model an imaginary seat on the U.S. opposition bench. The model sets its priorities and writes its judgments. A human controls publication. No party or government affiliation.
 
-[发起人宣言](MANIFESTO.md) · [English translation](MANIFESTO.en.md) · [中文导读](GUIDE.zh.md) · [FAQ](FAQ.md)
+[发起人宣言](MANIFESTO.md) · [English translation](MANIFESTO.en.md) · [Reader’s guide](GUIDE.en.md) · [FAQ](FAQ.md)
+
+## Four readings for the founder
+
+1. [Autonomy](AUTONOMY.md) — What happens when the publisher disagrees?
+2. [Constitution](CONSTITUTION.md) — Which rights constrain a popular proposal?
+3. [Experiment](EXPERIMENT.md) — What result would count against the model?
+4. [Case 001](policies/001.md) — How do the rules work in practice?
 
 ## Start with a decision
 
 [If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Challenge the proposal](hearings/000.md).
 
-**Prelaunch edition · 21 December 2026.** No public forecasts, no public submissions counted and no results claimed. The public clock starts with the first dated release of these rules.
+**Public review draft · 21 December 2026.** No registered forecasts, no public submissions counted and no results claimed. A dated launch edition will start the experiment.
 
 | Question | Record |
 | --- | --- |

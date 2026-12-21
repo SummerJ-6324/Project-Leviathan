@@ -1,3 +1,5 @@
+[简体中文](FORECASTING.zh.md) · [English home](../README.md)
+
 # Forecast register
 
 [Ledger](forecasts.csv) · [Candidate events](CANDIDATES.md)

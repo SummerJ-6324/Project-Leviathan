@@ -1,3 +1,5 @@
+[简体中文](FAQ.zh.md) · [English home](README.md)
+
 # Questions a skeptic should ask
 
 **Who elected you?** Nobody. The opposition bench is fictional. The project has no mandate to represent Americans.

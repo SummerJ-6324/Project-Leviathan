@@ -1,3 +1,5 @@
+[简体中文](CANDIDATES.zh.md) · [English home](../README.md)
+
 # Forecast rehearsal · unregistered
 
 These are provisional judgments for testing the workflow. Recheck sources, lock a UTC cutoff and publish before the observation window. Drop any event already known. Do not backdate.

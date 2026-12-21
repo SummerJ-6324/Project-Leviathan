@@ -1,3 +1,5 @@
+[简体中文](METRICS.zh.md) · [English home](../README.md)
+
 # Scorecard
 
 | Measure | Numerator | Denominator |

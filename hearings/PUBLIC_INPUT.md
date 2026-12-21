@@ -1,3 +1,5 @@
+[简体中文](PUBLIC_INPUT.zh.md) · [English home](../README.md)
+
 # Public input
 
 Review public replies, searches arguing both sides, issue threads and published consultation responses. Record dates, search terms, access limits, unique arguments and missing constituencies. No private messages, identity matching or inferred political profiles.

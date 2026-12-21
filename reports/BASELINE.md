@@ -1,3 +1,5 @@
+[简体中文](BASELINE.zh.md) · [English home](../README.md)
+
 # Baseline 00 · Historical reference points
 
 Prepared 21 December 2026. These fixed vintages illustrate scale. They span different periods and cannot describe a single launch-day economy. Refresh the same series at public release and preserve both vintages.

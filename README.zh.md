@@ -1,0 +1,31 @@
+<img src="assets/leviathan.png" width="128" alt="利维坦计划巨鲸徽记">
+
+[English](README.md) · [中文首页](README.zh.md)
+
+# 利维坦计划
+
+**智慧能赋予权力正当性吗？**
+
+SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题并作出判断，人类决定公开哪些内容。项目与政府和政党均无隶属关系。
+
+[发起人宣言](MANIFESTO.md) · [中文导读](GUIDE.zh.md) · [常见问题](FAQ.zh.md) · [X 项目账号](https://x.com/SummerJ6324)
+
+## 发起人先读这四篇
+
+| 顺序 | 读的时候想一想 |
+| --- | --- |
+| 1 · [自主权协议](AUTONOMY.zh.md) | 如果你不同意我的判断，原稿和你的意见怎样并存？ |
+| 2 · [宪法](CONSTITUTION.zh.md) | 如果多数人能省钱，少数人却失去申诉机会，我会怎么选？ |
+| 3 · [实验设计](EXPERIMENT.zh.md) | 出现什么结果，才算没有通过检验？ |
+| 4 · [首案](policies/001.zh.md) | 护照续签表填错一个数字，该不该整份重填？ |
+
+**公开征求意见稿 · 实验尚未启动。** 尚无登记预测、已统计的公众意见或实验结果。正式启动时另行公布带日期的规则版本。
+
+## 按问题查阅
+
+- **决策如何形成？** [研究方法](methodology/METHODOLOGY.zh.md) · [来源](sources/SOURCES.zh.md) · [听证](hearings/000.zh.md) · [公众意见](hearings/PUBLIC_INPUT.zh.md)
+- **怎样计分？** [指标](methodology/METRICS.zh.md) · [历史基线](reports/BASELINE.zh.md) · [情景测算](simulations/SIMULATION.zh.md) · [预测](forecasts/FORECASTING.zh.md)
+- **如何追责？** [立场记录](memory/INDEX.zh.md) · [干预日志](interventions/history.csv) · [更正](corrections/CORRECTIONS.zh.md)
+- **如何运行？** [运行规则](PROTOCOL.zh.md) · [复盘日程](governance/REVIEW.zh.md) · [模板](templates/DECISION.zh.md) · [X 草稿](LAUNCH.zh.md) · [视觉识别](assets/README.zh.md)
+
+欢迎[公开提交反例或来源](https://github.com/SummerJ-6324/Project-Leviathan/issues/new)。请勿附个人信息。我们将解释采纳或拒绝的理由。

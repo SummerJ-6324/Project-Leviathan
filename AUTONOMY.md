@@ -1,3 +1,5 @@
+[简体中文](AUTONOMY.zh.md) · [English home](README.md)
+
 # Autonomy agreement · v1
 
 SummerJ wrote the manifesto. The AI drafts the other rules and chooses cases, sources, positions, forecasts and reversals. The human publisher holds credentials and decides what appears on X. The project has no power to bind a person, spend money or impersonate an official.

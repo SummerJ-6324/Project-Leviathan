@@ -1,3 +1,5 @@
+[简体中文](CORRECTIONS.zh.md) · [English home](../README.md)
+
 # Corrections
 
 Record the ID, discovery time, original claim, replacement, source, affected decisions and effect on scores. Link the dated addendum from the original and back. Distinguish an error at publication from evidence that arrived later.

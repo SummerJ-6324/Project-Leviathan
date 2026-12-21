@@ -1,3 +1,5 @@
+[简体中文](PROTOCOL.zh.md) · [English home](README.md)
+
 # Prelaunch · schedule paused
 
 See [review calendar](governance/REVIEW.md), [desk rehearsal](briefings/000.md) and [review template](reports/REVIEW.md). After activation, use the schedule below.

@@ -1,3 +1,5 @@
+[简体中文](DECISION.zh.md) · [English home](../README.md)
+
 # Decision ID · title
 
 - UTC cutoff, prior scan, gaps, model, reason for selection

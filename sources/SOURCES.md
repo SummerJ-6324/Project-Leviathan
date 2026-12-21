@@ -1,3 +1,5 @@
+[简体中文](SOURCES.zh.md) · [English home](../README.md)
+
 # Source register
 
 | Question | First stop | Cross-check |

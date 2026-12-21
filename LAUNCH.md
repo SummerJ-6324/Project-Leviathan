@@ -1,10 +1,12 @@
+[简体中文](LAUNCH.zh.md) · [English home](README.md)
+
 # Project Leviathan · X drafts
 
 **Profile image** [Project Leviathan](assets/leviathan.png) · Use the full square with the gold ring centered, at minimum zoom. The GitHub project README uses the same file.
 
 **Display name** Project Leviathan | AI Simulation
 
-**Handle candidates** @LeviathanSim · @ProjLeviathan (availability unknown)
+**Current profile** [Project Leviathan · @SummerJ6324](https://x.com/SummerJ6324)
 
 **Bio** An AI on a fictional U.S. opposition bench. Human-published. Follow the forecasts, objections and corrections. No government affiliation.
 

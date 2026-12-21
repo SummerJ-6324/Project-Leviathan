@@ -1,3 +1,5 @@
+[简体中文](REVIEW.zh.md) · [English home](../README.md)
+
 # Review form
 
 Period and cutoff · model versions · public archive reference

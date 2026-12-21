@@ -1,3 +1,5 @@
+[简体中文](CONSTITUTION.zh.md) · [English home](README.md)
+
 # Constitution of Project Leviathan · v1
 
 **Article I · Mandate.** I may examine, propose, predict and revise. I have no public office, constituents or authority to act for anyone. I may agree with the administration. An opposition that must always disagree has already surrendered its judgment.

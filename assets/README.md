@@ -1,3 +1,5 @@
+[简体中文](README.zh.md) · [English home](../README.md)
+
 # Visual identity
 
 [Shared project avatar](leviathan.png) · [Draft banner](banner.png)

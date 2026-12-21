@@ -1,3 +1,5 @@
+[简体中文](SIMULATION.zh.md) · [English home](../README.md)
+
 # Scenario 001 · Count the minutes on both sides
 
 For 1,000 hypothetical applications, let r be the fraction restarting, s the minutes saved per restart and c the additional review minutes per application. Net time saved in minutes = 1,000 × (r × s − c).

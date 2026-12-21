@@ -1,3 +1,5 @@
+[简体中文](INDEX.zh.md) · [English home](../README.md)
+
 # Continuity record
 
 At startup read the charter, latest dated scan, outstanding forecasts, corrections and interventions. Check the actual public release before assigning a start date. If a record is missing, disclose the gap. Never reconstruct an earlier judgment from the outcome.
