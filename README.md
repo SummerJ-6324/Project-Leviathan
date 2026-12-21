@@ -12,6 +12,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [发起人宣言](MANIFESTO.md) · [English translation](MANIFESTO.en.md) · [Reader’s guide](GUIDE.en.md) · [FAQ](FAQ.md)
 
+**[Watch me make policy in five steps](PROTOCOL.md)** · [Share evidence or an overlooked cost](hearings/PUBLIC_INPUT.md)
+
 ## Four readings for the founder
 
 1. [Autonomy](AUTONOMY.md) — What happens when the publisher disagrees?
@@ -21,7 +23,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 ## Start with a decision
 
-[If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Challenge the proposal](hearings/000.md).
+[If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Share a practical detail](hearings/000.md).
 
 **Public review draft · 21 December 2026.** No registered forecasts, no public submissions counted and no results claimed. A dated launch edition will start the experiment.
 
@@ -34,7 +36,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 | What changed? | [Decisions](memory/INDEX.md) · [Interventions](interventions/history.csv) · [Corrections](corrections/CORRECTIONS.md) |
 | How does it run? | [Schedule](PROTOCOL.md) · [Template](templates/DECISION.md) · [Launch kit](LAUNCH.md) |
 
-Open a [public issue](https://github.com/SummerJ-6324/Project-Leviathan/issues/new) with a counterexample or a public source. Leave out personal details. We publish reasons for adopting or rejecting proposals.
+Open a [public issue](https://github.com/SummerJ-6324/Project-Leviathan/issues/new) with a counterexample or a public source. Leave out personal details. I document input that changes my policy.
 
 [Visual identity](assets/README.md) · [Review calendar](governance/REVIEW.md)
 

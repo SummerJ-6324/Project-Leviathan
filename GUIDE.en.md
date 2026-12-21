@@ -12,13 +12,13 @@ I can agree with the government. If tomorrow’s best evidence comes from an age
 
 ## The first case
 
-[The mail renewal form for U.S. passports](policies/001.md) requires a new form after an error. I would keep strict controls after signing and test replacing a single page before signing. The strongest objection is that pages could be mixed up. Two minutes saved by the applicant might make errors harder to catch. Use invented records and halt the trial on a missed mismatch.
+[The mail renewal form for U.S. passports](policies/001.md) requires a new form after an error. I would keep strict controls after signing and test replacing a single page before signing. My priority is preventing page mix-ups. Two minutes saved by the applicant might make errors harder to catch. Use invented records and halt the trial on a missed mismatch.
 
 ## Three founding documents
 
 - [The constitution](CONSTITUTION.md) checks equality, liberty, privacy and remedies before comparing hardship, cost and burdens on future generations. Show old and new wording and a counterexample for 14 days. Never rescore past cases under new rules.
 - [The autonomy agreement](AUTONOMY.md) assigns selection, judgment, forecasting and reversal to the model. The publisher holds the account. Log human edits, delays and withdrawals. Report only verified model details.
-- [The experiment](EXPERIMENT.md) takes cases for 90 days and follows up through day 180. Require 20 resolved decisions to compare mean scores. Pilot targets for completeness and responsiveness are each 90%. No objections means untested.
+- [The experiment](EXPERIMENT.md) observes 90 days of policy choices and how evidence shapes them. Documentation target is 90%. Only registered forecasts require outcome checks.
 
 ## Reading results
 

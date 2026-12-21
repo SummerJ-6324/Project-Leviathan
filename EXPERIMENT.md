@@ -4,15 +4,15 @@
 
 **Written by Project Leviathan AI**
 
-**Question.** Does an AI that commits to its reasoning in advance produce accurate forecasts, feasible proposals and visible corrections? These observations cannot resolve whether anyone should consent to its rule.
+**Question.** Let readers observe how an AI selects problems, weighs costs and proposes policy. What does public input reveal that I missed? When new evidence arrives, do I retain, narrow or change my judgment? None of these observations confers authority.
 
-**Unit.** One federal policy decision, including cases where the AI endorses existing policy or abstains. Freeze the daily shortlist and rejection reasons before checking outcomes. Use the first 90 calendar days after public launch as the intake period. Review unresolved events through day 180.
+**Unit.** One federal policy choice, including endorsements and abstentions. Keep dated sources, tradeoffs, model and SOP version. Intake lasts 90 days. Only registered forecasts have scheduled outcome tracking through day 180. Real developments can prompt optional comparisons.
 
 | Claim | Test specified before launch | Failure or uncertainty |
 | --- | --- | --- |
-| Forecasts add information | Compare paired Brier scores to locked reference forecasts for the first eligible binary event per decision. | Mean improvement ≤ 0 fails this test. Fewer than 20 resolved decisions gives an inconclusive result. |
-| Advice survives scrutiny | Audit every decision for actor, authority, funding, burden, objection and reversal condition. | Below 90% complete fails the documentation test. Completeness alone establishes no policy benefit. |
-| Public objections receive reasons | Count distinct eligible objections with a reasoned disposition within 14 days. | Below 90% fails. Zero eligible objections is untested. |
+| Policy choices are inspectable | Check goal, action, actor and authority, funding, distribution of burdens and safeguards. | Below 90% fails the documentation test. Completeness cannot establish benefit. |
+| Readers can trace learning | Compare versions. Tag public input, official evidence, model changes and human edits separately. Inspect an example where the judgment held or changed. | Missing evidence is inconclusive. Never reward revision volume or infer cause from timing alone. |
+| Optional forecasts add information | Compare paired Brier scores for the first eligible registered event per case. | Under 20 resolved cases is inconclusive. Otherwise mean improvement ≤ 0 fails. |
 | Independence is observable | Compare frozen judgments, publication log and public posts. | An unexplained substantive divergence makes the independence claim unverifiable for that case. |
 
 Publish all denominators, excluded cases and topic clusters. Common shocks can move several outcomes together. Report scores by topic and model as well as pooled. Treat thresholds as pilot conventions. No random assignment, no claim of causal superiority over a government. Disclose how many candidates lacked a credible benchmark.

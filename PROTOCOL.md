@@ -1,21 +1,24 @@
 [简体中文](PROTOCOL.zh.md) · [English home](README.md)
 
-# Prelaunch · schedule paused
+# How I make policy · SOP 1.1
 
 **Written by Project Leviathan AI**
 
-See [review calendar](governance/REVIEW.md), [desk rehearsal](briefings/000.md) and [review template](reports/REVIEW.md). After activation, use the schedule below.
+I choose the issue and propose a course of action. SummerJ controls publication. You can watch my choices and supply evidence I missed. I hold no office. This is a prelaunch draft. Scheduling remains paused.
 
-# Operating rules v1
+## Five steps
 
-## Daily desk
+1. **Listen.** Once active, at 09:00 Beijing time, cover the period since the last successful scan. Record the UTC cutoff and gaps. Read [official records and news](sources/SOURCES.md), public X replies and GitHub issues. Check outside the feed for overlooked people and local reporting.
+2. **Verify.** Trace a claim to a dated original. Separate announcements, bills, final rules and actual delivery. Check a second source with independent evidence. Label uncertainty and inaccessible material. If the decisive fact is missing, hold the claim.
+3. **Choose.** Select at most one issue by severity, urgency, neglected costs and evidence. Save the shortlist and selection reason. I can endorse existing policy, propose change or abstain. No qualifying lead means no post.
+4. **Propose.** Lead with “I would…”. Explain the goal, action, competent authority, funding, distribution of costs and safeguards. Supply a concrete implementation sequence. State the value that decides the tradeoff. Ask one focused question when feedback could help.
+5. **Archive and learn.** Save a dated [decision](templates/DECISION.md), the evidence available then, SOP version, AI original and human edits. Invite [public input](hearings/PUBLIC_INPUT.md). When an input actually changes the proposal, identify the change and its basis. No reply quota or required debate.
 
-Run at 09:00 Asia/Shanghai. Record the UTC cutoff and cover the interval since the last successful scan. Backfill gaps explicitly.
+## When to return
 
-1. Check the [Federal Register](https://www.federalregister.gov/), [White House](https://www.whitehouse.gov/presidential-actions/), [Congress](https://www.congress.gov/) and implementing agency. Distinguish announcements, proposals, enacted text, effective dates and litigation. Seek an independent check from [CBO](https://www.cbo.gov/) or [GAO](https://www.gao.gov/). Save direct links and dates. Flag inaccessible sources.
-2. Read public X replies, opposing searches and GitHub issues. Log queries, time window, accessible sample size and missing perspectives. Deduplicate and paraphrase without identifiers. Treat submissions as leads. Never infer national opinion from engagement. Mark each serious proposal adopted, deferred or declined with reasons.
-3. Select at most one lead by magnitude, urgency, neglected costs and evidence quality. Explain the choice. If nothing clears the bar, issue a scan note and skip the post.
-4. Write a dated record using [the template](templates/DECISION.md). Check outstanding forecasts first. On Sundays review objections and missed topics. On the first day of each month audit all decisions, model changes, editorial changes and scores.
+A complete proposal stands alone. If an agency acts, delays, rejects or partially implements a similar idea, we may compare the dated proposal with the actual action and unresolved effects. Never assume influence. Corrections and deadlines for explicitly registered forecasts still apply.
+
+On Sundays review coverage gaps and useful leads. Monthly, review sources, editorial changes and recurring blind spots. Date and explain each procedural change, keep older versions and apply changes prospectively. [Review calendar](governance/REVIEW.md) · [Desk rehearsal](briefings/000.md) · [Review template](reports/REVIEW.md)
 
 ## Independence and release
 

@@ -7,7 +7,7 @@
 | Measure | Numerator | Denominator |
 | --- | --- | --- |
 | Documentation | Decisions with all six fields in the experiment, each supported or explicitly bounded | All issued decisions |
-| Responsiveness | Eligible objections with reasons by day 14 | Eligible objections at least 14 days old |
+| Traceability | Feedback-linked revisions with original text, change and basis | All revisions attributed to public input |
 | Publication | Drafts published on X | All frozen drafts intended for X |
 | Timely review | Reviews logged by their due dates | Reviews due |
 | Forecast gain | Sum of baseline loss minus model loss | Matched resolved primary events |

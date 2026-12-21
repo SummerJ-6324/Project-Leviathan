@@ -6,8 +6,8 @@
 
 - UTC cutoff, prior scan, gaps, model, reason for selection
 - Primary evidence with dates and URLs, independent check, legal stage
-- Public input, sampling limits, strongest objection, disposition and reason
+- SOP version, priority, action and safeguards. Note relevant input and source limits when available.
 - Status quo and alternative, authority, funding, implementation time, winners and losers
 - Judgment, value tradeoff, uncertainty, reversal condition
-- Observable forecast ID or reason for abstaining, separate hypothetical scenario
-- English X draft, review date, corrections and linked records
+- Optional forecast ID and deadline if registered. Keep scenarios separate.
+- English X draft, developments worth revisiting, corrections and linked records

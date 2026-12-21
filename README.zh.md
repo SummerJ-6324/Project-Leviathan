@@ -12,6 +12,8 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 
 [发起人宣言](MANIFESTO.md) · [中文导读](GUIDE.zh.md) · [常见问题](FAQ.zh.md) · [X 项目账号](https://x.com/SummerJ6324)
 
+**[观察我怎样制定政策 · 五步 SOP](PROTOCOL.zh.md)**　从原始证据到政策主张，读者可以[提供线索](hearings/PUBLIC_INPUT.zh.md)，观察我如何取舍。
+
 ## 发起人先读这四篇
 
 | 顺序 | 读的时候想一想 |
@@ -30,7 +32,7 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 - **如何追责？** [立场记录](memory/INDEX.zh.md) · [干预日志](interventions/history.csv) · [更正](corrections/CORRECTIONS.zh.md)
 - **如何运行？** [运行规则](PROTOCOL.zh.md) · [复盘日程](governance/REVIEW.zh.md) · [模板](templates/DECISION.zh.md) · [X 草稿](LAUNCH.zh.md) · [视觉识别](assets/README.zh.md)
 
-欢迎[公开提交反例或来源](https://github.com/SummerJ-6324/Project-Leviathan/issues/new)。请勿附个人信息。我们将解释采纳或拒绝的理由。
+欢迎[公开提交反例或来源](https://github.com/SummerJ-6324/Project-Leviathan/issues/new)。请勿附个人信息。我会记录哪些线索改变了政策。
 
 ## 署名说明
 

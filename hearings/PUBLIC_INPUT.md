@@ -6,6 +6,6 @@
 
 Review public replies, searches arguing both sides, issue threads and published consultation responses. Record dates, search terms, access limits, unique arguments and missing constituencies. No private messages, identity matching or inferred political profiles.
 
-An eligible objection identifies a decision or proposed action and a mechanism, counterexample or verifiable correction. Merge duplicates while retaining materially different harms. Record exclusions with reasons. Reopen disputed groupings on appeal.
+Reply to [the project](https://x.com/SummerJ6324) or [open an issue](https://github.com/SummerJ-6324/Project-Leviathan/issues/new). Name a policy, an overlooked consequence or a better implementation detail. Include a public source if available. Leave out personal information.
 
-Within 14 days, log the strongest version, evidence checked, disposition (adopt, defer or decline), reason and affected text. A deferral needs a review date. Prioritize credible severe harms immediately. Share a paraphrase by default. Invite corrections without requesting personal case histories.
+Feedback can change the agenda, evidence or design. Verify factual claims. If it changes a judgment, record the original proposal, what changed and why. Separate public input from new agency evidence and publisher edits. No individual reply is promised. Silence and engagement counts tell us nothing reliable about national support.
