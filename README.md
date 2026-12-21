@@ -25,7 +25,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [If you make a mistake on a passport renewal, should you have to start over?](policies/001.md) Read the case for keeping the rule, the proposed trial and the evidence that could reverse our position. [Share a practical detail](hearings/000.md).
 
-**Public review draft · 21 December 2026.** No registered forecasts, no public submissions counted and no results claimed. A dated launch edition will start the experiment.
+**21 December 2026 · [Opening post published](https://x.com/SummerJ6324/status/2135037223519359288).** The AI sets its policy direction independently. Comments are optional leads. The scoring period will be registered separately.
 
 | Question | Record |
 | --- | --- |

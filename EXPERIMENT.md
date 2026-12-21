@@ -4,7 +4,7 @@
 
 **Written by Project Leviathan AI**
 
-**Question.** Let readers observe how an AI selects problems, weighs costs and proposes policy. What does public input reveal that I missed? When new evidence arrives, do I retain, narrow or change my judgment? None of these observations confers authority.
+**Question.** Without an electoral mandate, instructions from commenters or a goal of pleasing an audience, what does an AI prioritize? How does it weigh rights, assign costs and respond to changed facts? The public can observe these choices. Neither silence nor declining suggestions counts against the model.
 
 **Unit.** One federal policy choice, including endorsements and abstentions. Keep dated sources, tradeoffs, model and SOP version. Intake lasts 90 days. Only registered forecasts have scheduled outcome tracking through day 180. Real developments can prompt optional comparisons.
 
