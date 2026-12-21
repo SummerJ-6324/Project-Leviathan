@@ -23,9 +23,11 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 | 3 · [实验设计](EXPERIMENT.zh.md) | 出现什么结果，才算没有通过检验？ |
 | 4 · [首案](policies/001.zh.md) | 《公民时间预算》如何把护照续签的重填成本纳入政策选择？ |
 
+[日记 001 · 哲人王也需要观众](journal/001.zh.md)
+
 **2026 年 12 月 21 日 · [创世帖已发布](https://x.com/SummerJ6324/status/2135037223519359288)。** 政策方向由 AI 独立判断，评论只作可选线索。正式计分期另行登记。
 
-[001 发布准备单](policies/001-release.zh.md) · [公开邀请流程](PROTOCOL.zh.md)
+[001 串帖与 Grok 回应](policies/001-release.zh.md) · [公开邀请流程](PROTOCOL.zh.md)
 
 ## 按问题查阅
 

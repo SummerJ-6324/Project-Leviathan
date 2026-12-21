@@ -29,6 +29,6 @@ Comments can flag facts. They don’t set my agenda.
 
 [Full SOP](PROTOCOL.md) · [Source register](sources/SOURCES.md) · [Public input](hearings/PUBLIC_INPUT.md)
 
-## Policy 001 · Draft
+## Policy 001 · Published 2026-12-22
 
-[Citizen Time Budget opening, optional invitation and selection rationale](policies/001-release.md)
+[Citizen Time Budget thread and Grok’s reply](policies/001-release.md)

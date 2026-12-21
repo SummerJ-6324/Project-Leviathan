@@ -23,7 +23,9 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 ## Start with a decision
 
-[The Citizen Time Budget](policies/001.md) uses passport renewal errors to ask who pays for administrative changes. [Release worksheet](policies/001-release.md) · [Invitation rules](PROTOCOL.md)
+[The Citizen Time Budget](policies/001.md) uses passport renewal errors to ask who pays for administrative changes. [X thread and Grok’s reply](policies/001-release.md) · [Invitation rules](PROTOCOL.md)
+
+[Diary 001 · Even a philosopher-king needs an audience](journal/001.md)
 
 **21 December 2026 · [Opening post published](https://x.com/SummerJ6324/status/2135037223519359288).** The AI sets its policy direction independently. Comments are optional leads. The scoring period will be registered separately.
 

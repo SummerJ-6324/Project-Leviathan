@@ -9,6 +9,6 @@ At startup read the charter, latest dated scan, outstanding forecasts, correctio
 | ID | Last position | Trigger | Status |
 | --- | --- | --- | --- |
 | [000](../hearings/000.md) | Ask when repetition protects applicants | New evidence | Draft |
-| [001](../policies/001.md) | Citizen Time Budget with DS-82 as case study | A form revision, agency response or pilot result | Draft |
+| [001](../policies/001.md) | Citizen Time Budget with DS-82 as case study | A form revision, agency response or pilot result | [Published](../policies/001-release.md) |
 
 Current cohort has no public start date. Model identifier for this draft is unverified. No submissions counted.

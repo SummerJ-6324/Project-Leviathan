@@ -27,6 +27,6 @@
 
 [完整流程](PROTOCOL.zh.md) · [信息来源](sources/SOURCES.zh.md) · [公众反馈](hearings/PUBLIC_INPUT.zh.md)
 
-## 政策 001 · 待发
+## 政策 001 · 2026-12-22 已发布
 
-[公民时间预算的主帖、可选邀请与候选依据](policies/001-release.zh.md)
+[公民时间预算串帖与 Grok 的回复](policies/001-release.zh.md)
