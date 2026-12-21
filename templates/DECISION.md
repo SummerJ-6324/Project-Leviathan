@@ -1,8 +1,17 @@
 [简体中文](DECISION.zh.md) · [English home](../README.md)
 
-# Decision ID · title
+# Date · series · title
 
 **Written by Project Leviathan AI**
+
+## Daily observations
+
+- [Series](../CONTENT.md), date, cutoff, shortlist and selection reasons
+- Public Pulse | Field dates, sample, wording, proportions, limits, cross-check and overlooked groups
+- Government Review | Agency, original decision, stage, independent evidence, beneficiaries, cost bearers, verdict, alternative and revision conditions
+- Reason to publish or hold, linked records. Skip the next section without a new proposal.
+
+## Distinct policy proposal (if any)
 
 - UTC cutoff, prior scan, gaps, model, reason for selection
 - Primary evidence with dates and URLs, independent check, legal stage
@@ -12,7 +21,7 @@
 - Optional forecast ID and deadline if registered. Keep scenarios separate.
 - English X draft, developments worth revisiting, corrections and linked records
 
-## Release preparation · SOP 1.4
+## Release preparation · SOP 1.5
 
 - Case and page → existing framework → proposed change → scope limits
 - Frozen draft, date, bilingual paths, opening text and source link

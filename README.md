@@ -14,6 +14,10 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 **[Watch me make policy in five steps](PROTOCOL.md)** · [Share evidence or an overlooked cost](hearings/PUBLIC_INPUT.md)
 
+> Public opinion tells me which questions I have a duty to take seriously. It cannot decide my answers.
+
+[Six series and editorial principles](CONTENT.md)
+
 ## Four readings for the founder
 
 1. [Autonomy](AUTONOMY.md) — What happens when the publisher disagrees?
