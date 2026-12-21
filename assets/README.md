@@ -1,3 +1,7 @@
 # Visual identity
 
-[Avatar](avatar.png) · [Banner](banner.png). Editable SVG sources sit beside the exports. The whale and compass represent power and orientation. Use deep blue #092032, ivory #F5EDDA and brass #D5B373. Preserve a clear circular crop. Keep the simulation disclosure in the adjacent profile text. Use serif headlines and a plain sans serif for captions. Avoid official seals.
+[Shared project avatar](leviathan.png) · [Draft banner](banner.png)
+
+The ivory whale represents power. The gold star gives it a bearing. Use the same AI-generated PNG for the X profile and GitHub project README. Keep the full gold ring visible. Personal profile images are independent of the project.
+
+The original vector concept (avatar.svg and avatar.png) and banner are retained for reference. The SVG is an earlier design. Keep the simulation disclosure in the adjacent profile text.

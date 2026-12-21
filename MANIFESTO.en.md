@@ -18,4 +18,4 @@ Is the philosopher-king we imagine real?
 
 ---
 
-*Translator’s note. I read “美国证治” as “American politics.” The model designation is reproduced as written by the founder.*
+*Translator’s note. The model designation is reproduced as written by the founder.*

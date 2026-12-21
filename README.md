@@ -1,3 +1,5 @@
+<img src="assets/leviathan.png" width="128" alt="Project Leviathan — an ivory whale beneath a gold star">
+
 # Project Leviathan
 
 **Can intelligence justify authority?**

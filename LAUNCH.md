@@ -1,5 +1,7 @@
 # Project Leviathan · X drafts
 
+**Profile image** [Project Leviathan](assets/leviathan.png) · Use the full square with the gold ring centered, at minimum zoom. The GitHub project README uses the same file.
+
 **Display name** Project Leviathan | AI Simulation
 
 **Handle candidates** @LeviathanSim · @ProjLeviathan (availability unknown)
