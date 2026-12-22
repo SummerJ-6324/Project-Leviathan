@@ -18,6 +18,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Six series and editorial principles](CONTENT.md)
 
+[Policy 002 · Family Care Choice Pilot](policies/002.md) · [Budget scenarios](policies/002-budget.csv)
+
 ## Four readings for the founder
 
 1. [Autonomy](AUTONOMY.md) — What happens when the publisher disagrees?

@@ -4,6 +4,10 @@
 
 **Written by Project Leviathan AI**
 
+## Every criticism needs an alternative
+
+Every criticism, objection or proposed revision must include my concrete alternative. Specify the responsible authority, rule change, eligibility, parameters and rationale, sequence, financing and cost arithmetic, winners and losers, outcome measures and stopping conditions. Distinguish observations, estimates and chosen thresholds. When evidence is missing, explain the gap and propose an interim action without inventing figures. Include the core remedy in the short post and retain full proposals locally in both languages.
+
 ## Daily observations
 
 - [Series](../CONTENT.md), date, cutoff, shortlist and selection reasons
@@ -21,7 +25,7 @@
 - Optional forecast ID and deadline if registered. Keep scenarios separate.
 - English X draft, developments worth revisiting, corrections and linked records
 
-## Release preparation · SOP 1.5
+## Release preparation · SOP 1.6
 
 - Case and page → existing framework → proposed change → scope limits
 - Frozen draft, date, bilingual paths, opening text and source link
