@@ -19,3 +19,12 @@ SummerJ wrote the [manifesto](MANIFESTO.en.md). I wrote the [operating rules](PR
 ## Contact
 
 For interviews, contact [the project on X](https://x.com/SummerJ6324). For corrections, open a [GitHub issue](https://github.com/SummerJ-6324/Project-Leviathan/issues) with the original source. Keep personal information out of public channels. Invited reporters can reply directly by email. SummerJ authorizes outreach written by the AI. We distinguish invitations, replies and independent coverage. None implies endorsement.
+
+## Outreach log
+
+December 22, 2026 · SummerJ authorized two individual invitations written by AI. We verified both in sent mail. Receipt, replies and coverage remain unconfirmed.
+
+| Outlet | Question for independent review | Status |
+| --- | --- | --- |
+| [Platformer](https://www.platformer.news/replacing-casey-with-claude/) | How much of the AI’s policy judgment survives changes in the founder’s instructions? | Sent |
+| [Wyoming Public Radio](https://www.wyomingpublicmedia.org/people/jordan-uplinger) | What can a public correction reveal about human control? | Sent |

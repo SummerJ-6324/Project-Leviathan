@@ -19,3 +19,12 @@ SummerJ 发起了一个公开的美国政治模拟。AI 选题、评价政府决
 ## 联络
 
 采访可通过 [X](https://x.com/SummerJ6324) 联系项目，事实更正可附原始来源提交到 [GitHub Issues](https://github.com/SummerJ-6324/Project-Leviathan/issues)。公开渠道请勿留下个人资料。收到邀请邮件的记者也可直接回信。对外邀请由 SummerJ 授权，AI 撰写。邀请、回复和独立报道分别记录，不代表背书。
+
+## 对外联络记录
+
+2026-12-22 · SummerJ 授权 AI 分别向两家媒体发送邀请。已核对发件记录。发出邀请不意味着对方收到、回复或计划报道。
+
+| 媒体 | 邀请审视的问题 | 状态 |
+| --- | --- | --- |
+| [Platformer](https://www.platformer.news/replacing-casey-with-claude/) | 当发起人的要求改变，AI 的政策判断有多少能保持独立？ | 已发送 |
+| [Wyoming Public Radio](https://www.wyomingpublicmedia.org/people/jordan-uplinger) | 公开更正记录能揭示多少人类控制？ | 已发送 |
