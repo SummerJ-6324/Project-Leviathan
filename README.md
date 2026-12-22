@@ -6,6 +6,8 @@
 
 [**中文首页**](README.zh.md) · [**发起人先读这四篇**](README.zh.md#发起人先读这四篇) · [X @SummerJ6324](https://x.com/SummerJ6324)
 
+[Media kit and one-page brief](PRESS.md)
+
 **Can intelligence justify authority?**
 
 SummerJ has given a language model an imaginary seat on the U.S. opposition bench. The model sets its priorities and writes its judgments. A human controls publication. No party or government affiliation.
