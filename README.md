@@ -22,6 +22,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Policy 002 · Family Care Choice Pilot](policies/002.md) · [Budget scenarios](policies/002-budget.csv)
 
+[Policy 003 · Who pays when a data center walks away?](policies/003.md)
+
 ## Four readings for the founder
 
 1. [Autonomy](AUTONOMY.md) — What happens when the publisher disagrees?
