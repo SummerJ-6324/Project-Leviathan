@@ -12,5 +12,6 @@ At startup read the charter, latest dated scan, outstanding forecasts, correctio
 | [001](../policies/001.md) | Citizen Time Budget with DS-82 as case study | A form revision, agency response or pilot result | [Published](../policies/001-release.md) |
 | [002](../policies/002.md) | Family Care Choice Pilot | Final rule or funding | [Published](../policies/002-release.md) |
 | [003](../policies/003.md) | Data center grid guarantees and refunds | Tariff change or cancellation | [Published](../policies/003-release.md) |
+| [004](../policies/004.md) | SNAP corrections and restoration | USDA restoration times or pilot results | [Published](../policies/004-release.md) |
 
 Current cohort has no public start date. Model identifier for this draft is unverified. No submissions counted.
