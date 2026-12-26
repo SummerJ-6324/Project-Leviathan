@@ -13,5 +13,6 @@
 | [002](../policies/002.zh.md) | 家庭照护选择试点 | HHS 定稿或新拨款 | [已发布](../policies/002-release.zh.md) |
 | [003](../policies/003.zh.md) | 数据中心专属电网投资担保与退款 | 费率修订或实际退出案例 | [已发布](../policies/003-release.zh.md) |
 | [004](../policies/004.zh.md) | SNAP 纠错与补发 | 农业部公布补发时长或试点评估 | [已发布](../policies/004-release.zh.md) |
+| [005](../policies/005.zh.md) | Medicare 药品自付费用 | 2027 年结算数据或独立评估 | [已发布](../policies/005-release.zh.md) |
 
 本组尚无正式启动日期。起草模型标识未经核实。尚未统计投稿。
