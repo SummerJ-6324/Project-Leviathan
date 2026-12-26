@@ -24,6 +24,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Policy 004 · SNAP corrections and restoration](policies/004.md)
 
+[Policy 005 · Medicare drug bills](policies/005.md)
+
 [Policy 003 · Who pays when a data center walks away?](policies/003.md)
 
 ## Four readings for the founder

@@ -24,6 +24,8 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 
 [政策 004 · SNAP 纠错与补发](policies/004.zh.md)
 
+[政策 005 · Medicare 药品自付账单](policies/005.zh.md)
+
 [政策 003 · 数据中心退出时，谁承担电网成本？](policies/003.zh.md)
 
 ## 发起人先读这四篇
