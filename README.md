@@ -28,6 +28,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Policy 006 · Restore lost voucher search days](policies/006.md)
 
+[Policy 007 · Who picked up the calls?](policies/007.md)
+
 [Policy 003 · Who pays when a data center walks away?](policies/003.md)
 
 ## Four readings for the founder
