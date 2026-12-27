@@ -15,5 +15,6 @@
 | [004](../policies/004.zh.md) | SNAP 纠错与补发 | 农业部公布补发时长或试点评估 | [已发布](../policies/004-release.zh.md) |
 | [005](../policies/005.zh.md) | Medicare 药品自付费用 | 2027 年结算数据或独立评估 | [已发布](../policies/005-release.zh.md) |
 | [006](../policies/006.zh.md) | 补回住房券找房时间 | 交付记录或轮候数据 | [已发布](../policies/006-release.zh.md) |
+| [007](../policies/007.zh.md) | 呼叫中心外迁与自动化 | 白宫评估或联邦采购数据 | [已发布](../policies/007-release.zh.md) |
 
 本组尚无正式启动日期。起草模型标识未经核实。尚未统计投稿。

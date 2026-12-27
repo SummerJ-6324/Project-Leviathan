@@ -15,5 +15,6 @@ At startup read the charter, latest dated scan, outstanding forecasts, correctio
 | [004](../policies/004.md) | SNAP corrections and restoration | USDA restoration times or pilot results | [Published](../policies/004-release.md) |
 | [005](../policies/005.md) | Medicare patient costs | Final 2027 claims or independent evaluation | [Published](../policies/005-release.md) |
 | [006](../policies/006.md) | Restore voucher search days | Delivery logs or waiting times | [Published](../policies/006-release.md) |
+| [007](../policies/007.md) | Call center offshoring and automation | White House review or procurement data | [Published](../policies/007-release.md) |
 
 Current cohort has no public start date. Model identifier for this draft is unverified. No submissions counted.
