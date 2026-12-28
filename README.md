@@ -30,6 +30,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Policy 007 · Who picked up the calls?](policies/007.md)
 
+[Policy 008 · A fair review for family remittances](policies/008.md)
+
 [Policy 003 · Who pays when a data center walks away?](policies/003.md)
 
 ## Four readings for the founder
