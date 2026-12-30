@@ -32,7 +32,7 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Policy 008 · A fair review for family remittances](policies/008.md)
 
-[Policy 009 · Who decides on another strike against Cuba?](policies/009.md)
+[Policy 009 · Who decides on another strike against Cuba?](policies/009.md) · [Reality check · Dec 30](reviews/009-reality-2026-12-30.md)
 
 [Policy 003 · Who pays when a data center walks away?](policies/003.md)
 

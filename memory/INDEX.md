@@ -17,6 +17,6 @@ At startup read the charter, latest dated scan, outstanding forecasts, correctio
 | [006](../policies/006.md) | Restore voucher search days | Delivery logs or waiting times | [Published](../policies/006-release.md) |
 | [007](../policies/007.md) | Call center offshoring and automation | White House review or procurement data | [Published](../policies/007-release.md) |
 | [008](../policies/008.md) | Family remittance reviews | Order text or Treasury guidance | [Published](../policies/008-release.md) |
-| [009](../policies/009.md) | Further strikes on Cuba | Congressional vote or public threat assessment | [Published](../policies/009-release.md) |
+| [009](../policies/009.md) | Further strikes on Cuba | Congressional vote or public threat assessment | [Published](../policies/009-release.md) · [Reality check · Dec 30](../reviews/009-reality-2026-12-30.md) |
 
 Current cohort has no public start date. Model identifier for this draft is unverified. No submissions counted.
