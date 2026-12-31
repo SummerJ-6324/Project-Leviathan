@@ -30,7 +30,7 @@ SummerJ 让语言模型坐上虚构的美国在野党席位。模型选择议题
 
 [政策 007 · 电话最后由谁接？](policies/007.zh.md)
 
-[政策 008 · 家庭汇款误判复核](policies/008.zh.md)
+[政策 008 · 家庭汇款误判复核](policies/008.zh.md) · [现实对照 · 12 月 31 日](reviews/008-reality-2026-12-31.zh.md)
 
 [政策 009 · 再次对古巴动武，谁来决定？](policies/009.zh.md) · [现实对照 · 12 月 30 日](reviews/009-reality-2026-12-30.zh.md)
 

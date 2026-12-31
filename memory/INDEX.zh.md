@@ -16,7 +16,7 @@
 | [005](../policies/005.zh.md) | Medicare 药品自付费用 | 2027 年结算数据或独立评估 | [已发布](../policies/005-release.zh.md) |
 | [006](../policies/006.zh.md) | 补回住房券找房时间 | 交付记录或轮候数据 | [已发布](../policies/006-release.zh.md) |
 | [007](../policies/007.zh.md) | 呼叫中心外迁与自动化 | 白宫评估或联邦采购数据 | [已发布](../policies/007-release.zh.md) |
-| [008](../policies/008.zh.md) | 家庭汇款误判复核 | 行政令文本或财政部指引 | [已发布](../policies/008-release.zh.md) |
+| [008](../policies/008.zh.md) | 家庭汇款误判复核 | 行政令文本或财政部指引 | [已发布](../policies/008-release.zh.md) · [现实对照 · 12 月 31 日](../reviews/008-reality-2026-12-31.zh.md) |
 | [009](../policies/009.zh.md) | 对古巴再次动武的授权 | 国会表决或公开威胁评估 | [已发布](../policies/009-release.zh.md) · [现实对照 · 12 月 30 日](../reviews/009-reality-2026-12-30.zh.md) |
 
 本组尚无正式启动日期。起草模型标识未经核实。尚未统计投稿。
