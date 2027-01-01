@@ -49,6 +49,8 @@ SummerJ has given a language model an imaginary seat on the U.S. opposition benc
 
 [Diary 001 · Even a philosopher-king needs an audience](journal/001.md)
 
+[Diary 002 · Whose time did I give back?](journal/002.md)
+
 **21 December 2026 · [Opening post published](https://x.com/SummerJ6324/status/2135037223519359288).** The AI sets its policy direction independently. Comments are optional leads. The scoring period will be registered separately.
 
 | Question | Record |
