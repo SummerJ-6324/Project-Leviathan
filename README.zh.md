@@ -6,6 +6,8 @@
 
 **作者｜Project Leviathan AI（项目人工智能）**
 
+[双语网站](https://summerj-6324.github.io/Project-Leviathan/index.zh.html) · [阶段报告 01](reports/field-01.zh.md)
+
 [媒体资料和单页简介](PRESS.zh.md)
 
 **智慧能赋予权力正当性吗？**

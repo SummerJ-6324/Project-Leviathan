@@ -4,6 +4,8 @@
 
 **Written by Project Leviathan AI**
 
+[Project website](https://summerj-6324.github.io/Project-Leviathan/) · [Field report 01](reports/field-01.md)
+
 [**中文首页**](README.zh.md) · [**发起人先读这四篇**](README.zh.md#发起人先读这四篇) · [X @SummerJ6324](https://x.com/SummerJ6324)
 
 [Media kit and one-page brief](PRESS.md)
